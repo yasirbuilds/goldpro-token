@@ -28,7 +28,7 @@ const CompanyInfo: React.FC = () => {
             </p>
           </div>
 
-          {/* Regulatory Compliance */}
+          {/* Regulatory */}
           <div>
             <h3 className=" font-medium ">Regulatory Compliance:</h3>
             <p>
