@@ -6,7 +6,7 @@ const GetSection = () => {
   return (
     <section className="bg-[#161920] py-20 px-4" id="get-section">
       <div className="md:w-6/12 mx-auto flex flex-col items-center justify-center md:h-[50vh] h-[40vh] border border-[#ffb719] rounded-xl">
-        <h2 className="md:text-5xl text-2xl font-bold text-center mb-6 text-white">
+        <h2 className="md:text-5xl text-4xl font-bold text-center mb-6 text-white">
           Get <span className="text-[#ffb719]">GPRO!</span>{" "}
         </h2>
         <Image

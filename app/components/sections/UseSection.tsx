@@ -27,7 +27,7 @@ const UseSection = () => {
   return (
     <section className="flex flex-col md:flex-row justify-between px-4 md:px-12 py-16" id="use-section">
       <div className="md:w-[30%]">
-        <h2 className="md:text-5xl text-2xl font-bold relative leading-[1.2]">
+        <h2 className="md:text-5xl text-4xl font-bold relative leading-[1.2]">
           Uses of GPRO
           <span className="absolute left-1 -bottom-5 mt-2 block h-[2.5px] w-[25%] bg-[#ffb719]"></span>
         </h2>
@@ -37,7 +37,7 @@ const UseSection = () => {
           {data.map((item, index) => (
             <div
               key={index}
-              className="flex flex-col justify-center gap-6 p-10 rounded-xl shadow-lg md:w-[47%]"
+              className="flex flex-col justify-center gap-6 md:p-10 p-6 rounded-xl shadow-lg md:w-[47%]"
             >
               {item.img && (
                 <Image
@@ -47,12 +47,12 @@ const UseSection = () => {
                   height={70}
                 />
               )}
-              <h3 className="font-bold md:text-2xl">{item.title}</h3>
+              <h3 className="font-bold md:text-2xl text-2xl">{item.title}</h3>
               <p className="text-gray-600">{item.description}</p>
             </div>
           ))}
         </div>
-        <p className="md:text-xl leading-[1.5] text-[#444]">
+        <p className="md:text-xl text-lg leading-[1.5] text-[#444]">
           GPRO combines the reliability of gold with the convenience of digital
           currency, offering a secure and efficient way to manage your finances.
         </p>
@@ -60,9 +60,9 @@ const UseSection = () => {
           <h3 className="font-bold md:text-2xl text-xl">Staking details</h3>
           <div className="overflow-hidden mt-8">
             {/* Table Header */}
-            <div className="grid grid-cols-2 md:grid-cols-2 bg-[#fafafa]">
+            <div className="md:grid grid-cols-2 md:grid-cols-2 flex text-sm md:text-base bg-[#fafafa]">
               <div className="p-4 font-medium">Staking Period</div>
-              <div className="p-4 font-medium">
+              <div className="p-4 font-medium text-center md:text-start">
                 Minimum guaranteed discount percentage
               </div>
             </div>
@@ -77,10 +77,10 @@ const UseSection = () => {
                     : "bg-[#fafafa] hover:bg-[#edecec]"
                 }`}
               >
-                <div className="p-4 text-foreground font-medium md:pl-16">
+                <div className="p-4 text-foreground font-medium md:pl-16 pl-8">
                   {item.period}
                 </div>
-                <div className="p-4 text-muted-foreground md:pl-36">
+                <div className="p-4 text-muted-foreground md:pl-36 pl-16">
                   {item.discount}
                 </div>
               </div>

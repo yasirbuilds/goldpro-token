@@ -31,7 +31,7 @@ const FeatureSection = () => {
   return (
     <section className="flex flex-col md:flex-row justify-between px-4 md:px-12 py-16" id="feature-section">
       <div className="md:w-[30%]">
-        <h2 className="md:text-5xl text-2xl font-bold relative leading-[1.2]">
+        <h2 className="md:text-5xl text-4xl font-bold relative leading-[1.2]">
           Key Features of the <span className="text-[#ffb719]">GoldPro</span>{" "}
           Token
           <span className="absolute left-1 -bottom-5 mt-2 block h-[2.5px] w-[25%] bg-[#ffb719]"></span>
@@ -52,7 +52,7 @@ const FeatureSection = () => {
                   height={70}
                 />
               )}
-              <h3 className="font-bold md:text-2xl text-xl">{item.title}</h3>
+              <h3 className="font-bold md:text-2xl text-2xl">{item.title}</h3>
               <p className="text-gray-600">{item.description}</p>
             </div>
           ))}

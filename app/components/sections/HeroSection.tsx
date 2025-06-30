@@ -3,7 +3,7 @@ import Image from "next/image";
 const HeroSection = () => {
   return (
     <section className="bg-[url('/Images/Hero_BG.webp')] bg-cover bg-center min-h-screen flex items-center justify-center px-4">
-      <div className="flex flex-col md:flex-row items-center justify-center md:w-9/12 mx-auto gap-12 md:gap-0 mt-20">
+      <div className="flex flex-col md:flex-row items-center justify-center md:w-9/12 mx-auto gap-12 md:gap-0 md:mt-20 mt-28 pb-10 md:pb-0">
         <div className="md:w-1/2 w-10/12 z-10">
           <Image
             src="/Images/Hero_Img.webp"

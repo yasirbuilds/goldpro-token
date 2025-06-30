@@ -47,7 +47,7 @@ const Header = () => {
           left: 0,
           right: 0,
           zIndex: 50,
-          background: scrolled ? "transparent" : "transparent",
+          background: scrolled ? "white" : "transparent",
         }}
       >
         <header className="flex items-center justify-between px-4 md:px-12 py-4">
@@ -89,27 +89,30 @@ const Header = () => {
               </button>
             </div>
             {/* Mobile menu button */}
-            <button
-              className="md:hidden flex flex-col gap-1 p-2"
-              onClick={toggleMobileMenu}
-              aria-label="Toggle menu"
-            >
-              <span
-                className={`block w-6 h-0.5 bg-black transition-transform duration-300 ${
-                  mobileMenuOpen ? "rotate-45 translate-y-1.5" : ""
-                }`}
-              ></span>
-              <span
-                className={`block w-6 h-0.5 bg-black transition-opacity duration-300 ${
-                  mobileMenuOpen ? "opacity-0" : ""
-                }`}
-              ></span>
-              <span
-                className={`block w-6 h-0.5 bg-black transition-transform duration-300 ${
-                  mobileMenuOpen ? "-rotate-45 -translate-y-1.5" : ""
-                }`}
-              ></span>
-            </button>
+            <div className="md:hidden flex items-center gap-2">
+              <span className="text-sm font-medium">Menu</span>
+              <button
+                className="flex flex-col gap-1 p-2"
+                onClick={toggleMobileMenu}
+                aria-label="Toggle menu"
+              >
+                <span
+                  className={`block w-6 h-0.5 bg-black transition-transform duration-300 ${
+                    mobileMenuOpen ? "rotate-45 translate-y-1.5" : ""
+                  }`}
+                ></span>
+                <span
+                  className={`block w-6 h-0.5 bg-black transition-opacity duration-300 ${
+                    mobileMenuOpen ? "opacity-0" : ""
+                  }`}
+                ></span>
+                <span
+                  className={`block w-6 h-0.5 bg-black transition-transform duration-300 ${
+                    mobileMenuOpen ? "-rotate-45 -translate-y-1.5" : ""
+                  }`}
+                ></span>
+              </button>
+            </div>
           </div>
         </header>
       </div>
@@ -124,14 +127,21 @@ const Header = () => {
 
       {/* Mobile menu sidebar */}
       <div
-        className={`fixed top-0 right-0 h-full w-80 bg-white shadow-lg z-50 transform transition-transform duration-300 ease-in-out md:hidden ${
+        className={`fixed top-0 right-0 h-full w-[70%] bg-[#161920] text-white shadow-lg z-50 transform transition-transform duration-300 ease-in-out md:hidden ${
           mobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
         <div className="flex flex-col h-full">
           {/* Header */}
-          <div className="flex items-center justify-between p-6 border-b">
-            <Image src="/Images/Logo.svg" alt="Logo" width={120} height={28} />
+          <div className="flex items-center justify-between p-4 border-b">
+            <Link href="/">
+              <Image
+                src="/Images/Logo_white.png"
+                alt="Logo"
+                width={120}
+                height={28}
+              />
+            </Link>
             <button
               onClick={closeMobileMenu}
               className=""
@@ -167,7 +177,7 @@ const Header = () => {
 
           {/* Buttons */}
           <div className="flex flex-col gap-4 p-6 border-t">
-            <button className="rounded py-3 px-4 bg-[#ffb719] text-center font-medium">
+            <button className="rounded py-3 px-4 bg-[#ffb719] text-center font-medium text-black">
               Buy GPRO
             </button>
             <button className="rounded py-3 px-4 bg-black text-white flex items-center justify-center gap-2 font-medium">

@@ -9,7 +9,7 @@ const card = [
 const SpendSection = () => {
   return (
     <section className="bg-[url('/Images/Spend_BG.webp')] bg-cover bg-center" id="spend-section">
-      <h2 className="md:text-5xl text-2xl font-bold relative leading-[1.2] text-center py-16">
+      <h2 className="md:text-5xl text-4xl font-bold relative leading-[1.2] text-center py-16">
         Spend your <span className="text-[#ffb719]">GPRO!</span>{" "}
         <span className="absolute left-1/2  -bottom-16 mt-2 block h-[100px] w-[2.5px] bg-[#ffb719]"></span>
       </h2>
