@@ -61,8 +61,8 @@ const UseSection = () => {
           <div className="overflow-hidden mt-8">
             {/* Table Header */}
             <div className="md:grid grid-cols-2 md:grid-cols-2 flex text-sm md:text-base bg-[#fafafa]">
-              <div className="p-4 font-medium">Staking Period</div>
-              <div className="p-4 font-medium text-center md:text-start">
+              <div className="p-4 font-medium w-[40%]">Staking Period</div>
+              <div className="p-4 font-medium text-center md:text-start w-[60%] md:w-full">
                 Minimum guaranteed discount percentage
               </div>
             </div>
@@ -77,10 +77,10 @@ const UseSection = () => {
                     : "bg-[#fafafa] hover:bg-[#edecec]"
                 }`}
               >
-                <div className="p-4 text-foreground font-medium md:pl-16 pl-8">
+                <div className="p-4 text-foreground font-medium md:pl-16 pl-12">
                   {item.period}
                 </div>
-                <div className="p-4 text-muted-foreground md:pl-36 pl-16">
+                <div className="p-4 text-muted-foreground md:pl-36 pl-8">
                   {item.discount}
                 </div>
               </div>
